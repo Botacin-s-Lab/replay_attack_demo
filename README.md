@@ -44,7 +44,7 @@ csce_demo/
 pip install flask requests
 
 # Or using uv (if available)
-uv pip install flask requests
+uv add flask requests
 ```
 
 ### Running the Demo

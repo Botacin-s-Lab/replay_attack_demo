@@ -194,4 +194,4 @@ def demo_legitimate_usage(port: int = 5000):
 
 
 if __name__ == '__main__':
-    demo_legitimate_usage(port=5001)
+    demo_legitimate_usage(port=5000)
